@@ -1,0 +1,31 @@
+BookID,TenSach,TheLoai,NamXuatBan,SoTrang,DanhGia
+B001,Lap trinh Python co ban,Khoa hoc,2020,350,4.5
+B002,Sherlock Holmes,Trinh tham,2018,420,4.8
+B003,Dac Nhan Tam,Tinh cam,2019,280,4.4
+B004,Tri Tue Nhan Tao,Khoa hoc,2021,500,4.6
+B005,Harry Potter va Hon Da Phu Thuy,Phieu luu,2017,600,4.9
+B006,Atomic Habits,Phat trien,2020,300,4.8
+B007,Clean Code,Khoa hoc,2019,450,4.7
+B008,Nha Gia Kim,Tinh cam,2018,200,4.5
+B009,Tham tu Conan Tap 1,Trinh tham,2016,180,4.5
+B010,Sapiens,Khoa hoc,2020,440,4.8
+B011,One Piece Tap 1,Manga,2015,200,4.9
+B012,Mat Biec,Tinh cam,2019,250,4.7
+B013,Deep Work,Phat trien,2021,280,4.6
+B014,Agatha Christie Tuyen Tap,Trinh tham,2017,380,4.8
+B015,Hoang Tu Be,Tinh cam,2018,120,4.6
+B016,Naruto Tap 1,Manga,2016,190,4.6
+B017,Design Patterns,Khoa hoc,2018,395,4.5
+B018,Chien Tranh Va Hoa Binh,Van hoc,2017,800,4.9
+B019,Lot Tran Bi Mat,Trinh tham,2020,310,4.7
+B020,7 Thoi Quen Hieu Qua,Phat trien,2019,370,4.6
+B021,Giet Chim Nhai,Van hoc,2018,280,4.8
+B022,Homo Deus,Khoa hoc,2021,400,4.6
+B023,Totto-chan Ben Cua So,Tinh cam,2017,220,4.8
+B024,The Pragmatic Programmer,Khoa hoc,2020,320,4.8
+B025,Tat Den Toi Roi Sang,Phat trien,2019,260,4.7
+B026,Dragon Ball Tap 1,Manga,2015,210,4.7
+B027,Muon Kieu Song,Phat trien,2022,240,4.5
+B028,Introduction to Algorithms,Khoa hoc,2019,600,4.8
+B029,Nguyen Ly Thanh Cong,Phat trien,2018,320,4.5
+B030,Tu Duy Nhanh Va Cham,Khoa hoc,2020,480,4.7

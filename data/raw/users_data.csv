@@ -1,0 +1,201 @@
+UserID,HoTen,Tuoi,ThuNhap,Thang,NgheNghiep,DaTraSachDungHan
+U001,Pham Van Em,25,8300000,4,Giao vien,1
+U002,Nguyen Van An,27,12000000,7,Y ta,1
+U003,Pham Thi Yen,60,15900000,9,Bac si,1
+U004,Vo Van Hung,48,8800000,8,Y ta,0
+U005,Bui Van Minh,24,2700000,12,Sinh vien,1
+U006,Bui Thi Dung,49,18400000,2,Bac si,1
+U007,Ngo Thi Quynh,41,20900000,1,Lap trinh vien,1
+U008,Dang Thi Uyen,32,36500000,5,Quan ly,1
+U009,Tran Thi Bich,40,18500000,12,Lap trinh vien,1
+U010,Bui Van Hung,28,11900000,2,Ke toan,1
+U011,Pham Van Xuan,27,24400000,6,Lap trinh vien,1
+U012,Pham Thi Phuong,34,10500000,12,Giao vien,1
+U013,Pham Thi Chi,37,13400000,1,Ke toan,1
+U014,Pham Thi Ha,34,21000000,2,Lap trinh vien,0
+U015,Dang Thi Quynh,28,28800000,7,Lap trinh vien,1
+U016,Hoang Van Zung,31,19400000,9,Ky su,1
+U017,Le Van Son,32,8000000,4,Nhan vien van phong,1
+U018,Dang Thi Phuong,24,2500000,3,Sinh vien,0
+U019,Bui Thi Uyen,49,20100000,7,Quan ly,0
+U020,Dang Van Zung,38,11600000,1,Y ta,1
+U021,Vu Thi Dung,39,13400000,11,Y ta,1
+U022,Ngo Van Hung,38,10100000,12,Ky su,0
+U023,Hoang Thi Chi,40,11800000,11,Ky su,1
+U024,Ly Thi Phuong,26,6300000,6,Nhan vien van phong,1
+U025,Do Van An,22,12000000,6,Y ta,1
+U026,Pham Van Gia,31,20000000,1,Lap trinh vien,1
+U027,Ly Thi Tam,29,10100000,2,Giao vien,1
+U028,Le Van Hung,45,18000000,9,Ky su,1
+U029,Ly Van Zung,33,6800000,9,Nhan vien van phong,0
+U030,Dinh Thi Quynh,48,14300000,8,Ke toan,1
+U031,Vo Thi Tam,32,26300000,1,Bac si,1
+U032,Dang Thi Bich,28,17400000,12,Bac si,1
+U033,Dinh Thi Hoa,24,3400000,2,Sinh vien,1
+U034,Vo Van Tuan,41,33900000,12,Giam doc,1
+U035,Tran Thi Dung,60,52300000,4,Giam doc,1
+U036,Ngo Thi Bich,35,25800000,8,Lap trinh vien,1
+U037,Vu Van Binh,27,9400000,12,Giao vien,0
+U038,Do Van Em,40,21400000,9,Bac si,1
+U039,Do Van Binh,52,12200000,2,Ke toan,0
+U040,Dinh Thi Chi,28,7400000,11,Y ta,1
+U041,Do Van Rung,39,7400000,7,Giao vien,1
+U042,Bui Van An,58,20000000,3,Quan ly,0
+U043,Ngo Van Zung,52,12800000,7,Ke toan,0
+U044,Hoang Van Giang,53,8300000,4,Y ta,0
+U045,Ngo Van Minh,43,9500000,1,Nhan vien van phong,1
+U046,Le Thi Bich,35,9200000,9,Nhan vien van phong,0
+U047,Tran Van Xuan,35,6600000,10,Giao vien,0
+U048,Vo Thi Uyen,33,37100000,4,Quan ly,1
+U049,Vo Van Son,50,11500000,10,Giao vien,1
+U050,Hoang Thi Oanh,36,13300000,4,Ke toan,1
+U051,Nguyen Thi Quynh,52,13300000,2,Ke toan,1
+U052,Pham Van Son,23,5600000,9,Nhan vien van phong,1
+U053,Hoang Thi Phuong,24,20200000,6,Lap trinh vien,1
+U054,Dinh Van An,41,12100000,11,Y ta,1
+U055,Tran Van Gia,41,14800000,11,Y ta,1
+U056,Hoang Thi Lan,30,10600000,3,Giao vien,1
+U057,Do Van Hung,28,20900000,9,Lap trinh vien,0
+U058,Hoang Thi Bich,18,4700000,7,Sinh vien,1
+U059,Ngo Thi Quynh,44,14400000,3,Ky su,1
+U060,Tran Van Gia,47,18300000,2,Quan ly,1
+U061,Vo Thi Tam,41,10600000,6,Ky su,1
+U062,Ly Van Dat,25,15200000,6,Ky su,1
+U063,Tran Van Nam,28,20400000,11,Lap trinh vien,1
+U064,Le Van Binh,49,23200000,4,Quan ly,1
+U065,Vu Van Binh,30,24000000,12,Quan ly,0
+U066,Tran Thi Oanh,45,20300000,12,Bac si,1
+U067,Vu Thi Lan,42,38400000,8,Giam doc,1
+U068,Pham Thi Oanh,42,15800000,11,Bac si,1
+U069,Dinh Thi Oanh,41,8900000,11,Giao vien,1
+U070,Tran Van Gia,43,14900000,1,Y ta,0
+U071,Tran Thi Uyen,42,14500000,1,Ky su,1
+U072,Bui Van Gia,35,29200000,2,Lap trinh vien,1
+U073,Dinh Thi Ha,25,15300000,1,Ke toan,1
+U074,Dang Thi Ha,51,29500000,2,Bac si,1
+U075,Hoang Van Son,43,16200000,12,Lap trinh vien,1
+U076,Hoang Thi Tam,40,31500000,12,Quan ly,1
+U077,Ngo Van Gia,51,30700000,11,Quan ly,1
+U078,Nguyen Thi Lan,29,8400000,9,Nhan vien van phong,1
+U079,Dang Van Minh,55,37500000,10,Quan ly,1
+U080,Do Van Binh,56,39300000,9,Giam doc,1
+U081,Dinh Van Xuan,45,11400000,5,Ky su,1
+U082,Hoang Thi Hoa,24,19900000,11,Lap trinh vien,1
+U083,Do Thi Uyen,24,10800000,4,Ky su,0
+U084,Vo Van Giang,53,9500000,11,Giao vien,1
+U085,Le Van Vinh,45,31400000,4,Quan ly,1
+U086,Ly Thi Yen,51,7800000,3,Giao vien,1
+U087,Do Van Em,22,3000000,2,Sinh vien,0
+U088,Vo Thi Chi,42,15000000,8,Y ta,1
+U089,Do Van Gia,49,14000000,9,Y ta,1
+U090,Dang Van Hung,49,42400000,4,Giam doc,1
+U091,Hoang Thi Quynh,53,12300000,4,Y ta,1
+U092,Vu Van Gia,38,12600000,6,Ke toan,1
+U093,Ngo Van Em,28,13900000,7,Ky su,1
+U094,Dinh Thi Quynh,50,9400000,6,Giao vien,1
+U095,Ngo Van An,54,28100000,10,Bac si,1
+U096,Vu Thi Lan,32,9000000,1,Nhan vien van phong,0
+U097,Pham Van Rung,47,36300000,10,Quan ly,1
+U098,Vu Van Xuan,45,19000000,7,Quan ly,1
+U099,Le Thi Uyen,53,23500000,8,Quan ly,1
+U100,Nguyen Van Cuong,48,36900000,11,Quan ly,1
+U101,Hoang Thi Oanh,38,13000000,1,Ky su,1
+U102,Hoang Thi Anh,45,47600000,7,Giam doc,0
+U103,Nguyen Van Zung,38,20700000,8,Quan ly,1
+U104,Nguyen Thi Anh,29,14300000,11,Lap trinh vien,1
+U105,Le Thi Hoa,40,15700000,10,Bac si,1
+U106,Hoang Thi Anh,37,9900000,12,Giao vien,1
+U107,Tran Thi Anh,39,11300000,12,Nhan vien van phong,0
+U108,Hoang Van Tuan,29,17700000,1,Ke toan,1
+U109,Vo Thi Yen,42,24700000,2,Quan ly,1
+U110,Vo Van Binh,34,25100000,11,Bac si,1
+U111,Dinh Van Phuoc,45,5300000,6,Nhan vien van phong,0
+U112,Do Thi Dung,45,6100000,7,Giao vien,1
+U113,Le Van Phuoc,42,27400000,12,Lap trinh vien,1
+U114,Ly Van Rung,39,12200000,9,Y ta,1
+U115,Tran Van Hung,28,7700000,4,Nhan vien van phong,0
+U116,Dang Thi Oanh,57,34100000,10,Bac si,1
+U117,Do Van Giang,62,46800000,3,Giam doc,1
+U118,Ngo Van Gia,44,12700000,10,Ke toan,1
+U119,Pham Van Zung,22,2800000,2,Sinh vien,1
+U120,Dang Thi Yen,37,12800000,8,Y ta,1
+U121,Bui Thi Yen,18,3200000,4,Sinh vien,1
+U122,Dinh Van Nam,31,9000000,9,Nhan vien van phong,1
+U123,Do Van Hung,43,10000000,12,Y ta,1
+U124,Tran Van Zung,35,21500000,6,Bac si,1
+U125,Do Van Hung,30,13600000,12,Ky su,1
+U126,Hoang Thi Hoa,40,7800000,4,Y ta,1
+U127,Hoang Thi Bich,23,17000000,3,Ke toan,0
+U128,Dang Van Dat,40,12900000,3,Y ta,1
+U129,Do Van Rung,24,10800000,5,Giao vien,1
+U130,Tran Thi Chi,25,14200000,8,Ky su,1
+U131,Le Van Binh,37,28600000,3,Giam doc,1
+U132,Dinh Thi Anh,28,12200000,2,Ke toan,1
+U133,Ly Van Son,45,10200000,4,Nhan vien van phong,1
+U134,Vo Thi Uyen,44,53800000,5,Giam doc,1
+U135,Hoang Van Xuan,37,11200000,4,Giao vien,1
+U136,Le Van An,39,33500000,2,Bac si,1
+U137,Pham Thi Lan,35,7400000,1,Nhan vien van phong,0
+U138,Ly Van Binh,37,40700000,5,Giam doc,1
+U139,Pham Van Vinh,55,18900000,9,Bac si,1
+U140,Le Van Binh,32,9200000,1,Ke toan,1
+U141,Tran Thi Quynh,49,7400000,8,Nhan vien van phong,0
+U142,Dinh Van Rung,60,27100000,9,Quan ly,1
+U143,Vu Thi Uyen,21,8600000,12,Nhan vien van phong,1
+U144,Vo Van An,38,11700000,10,Giao vien,0
+U145,Dinh Van Vinh,25,10900000,8,Ke toan,1
+U146,Dang Thi Chi,34,17800000,7,Ke toan,1
+U147,Vu Van Minh,54,8900000,7,Giao vien,1
+U148,Do Thi Lan,34,16900000,12,Ky su,1
+U149,Do Van Cuong,56,36500000,1,Quan ly,1
+U150,Nguyen Van Xuan,25,25600000,9,Lap trinh vien,1
+U151,Dinh Van Nam,48,28600000,4,Giam doc,1
+U152,Pham Van Hung,55,54700000,1,Giam doc,1
+U153,Nguyen Van Vinh,51,16100000,2,Ke toan,1
+U154,Nguyen Thi Tam,38,25400000,9,Bac si,1
+U155,Dang Thi Chi,35,30500000,2,Bac si,1
+U156,Do Van Rung,55,12600000,7,Ke toan,1
+U157,Vo Van Son,31,10200000,4,Y ta,1
+U158,Vu Thi Ha,26,14600000,7,Ky su,1
+U159,Hoang Thi Chi,23,12700000,12,Ke toan,1
+U160,Dinh Van Rung,62,35000000,8,Giam doc,1
+U161,Pham Thi Yen,46,10800000,6,Y ta,1
+U162,Vu Van Zung,37,31800000,1,Quan ly,1
+U163,Do Thi Bich,42,39900000,3,Quan ly,1
+U164,Tran Van Son,30,5800000,8,Nhan vien van phong,0
+U165,Dang Van Em,23,2600000,7,Sinh vien,1
+U166,Tran Van Dat,44,14700000,11,Ke toan,1
+U167,Ngo Van Gia,46,9700000,11,Y ta,0
+U168,Pham Van Vinh,24,12200000,2,Y ta,1
+U169,Tran Thi Anh,37,9500000,7,Ke toan,1
+U170,Hoang Van Gia,52,7400000,12,Giao vien,1
+U171,Vu Van Phuoc,23,21800000,6,Lap trinh vien,1
+U172,Ly Thi Phuong,48,11700000,11,Y ta,1
+U173,Pham Van Rung,48,11200000,11,Giao vien,0
+U174,Hoang Thi Quynh,31,17700000,11,Ky su,1
+U175,Dang Thi Tam,24,4000000,5,Sinh vien,1
+U176,Hoang Van Vinh,65,48200000,10,Giam doc,0
+U177,Bui Van Dat,52,13100000,4,Ke toan,1
+U178,Vo Thi Lan,52,34200000,6,Bac si,0
+U179,Nguyen Van Tuan,24,14600000,5,Ke toan,0
+U180,Ly Van Binh,22,4100000,5,Sinh vien,1
+U181,Hoang Van Xuan,29,18400000,10,Lap trinh vien,1
+U182,Dang Thi Bich,44,11600000,11,Ky su,1
+U183,Le Van Cuong,36,49500000,12,Giam doc,1
+U184,Pham Van Em,45,25900000,3,Lap trinh vien,1
+U185,Le Van Hung,38,28800000,5,Lap trinh vien,0
+U186,Vu Van Binh,65,44800000,12,Giam doc,1
+U187,Ngo Van Xuan,33,7900000,11,Giao vien,0
+U188,Nguyen Van Hung,45,7800000,7,Y ta,1
+U189,Bui Thi Chi,46,42600000,10,Giam doc,1
+U190,Nguyen Thi Uyen,25,19800000,8,Lap trinh vien,1
+U191,Pham Van Vinh,42,14700000,10,Y ta,1
+U192,Bui Thi Dung,64,45300000,11,Giam doc,1
+U193,Tran Thi Hoa,20,4100000,2,Sinh vien,0
+U194,Dang Van Zung,36,17600000,6,Ky su,1
+U195,Ngo Van Em,48,11900000,12,Y ta,0
+U196,Hoang Thi Bich,55,11200000,7,Giao vien,1
+U197,Vu Thi Dung,56,29900000,4,Bac si,0
+U198,Bui Van Hung,39,24000000,1,Lap trinh vien,1
+U199,Pham Van Vinh,53,6800000,11,Giao vien,1
+U200,Le Van Binh,18,3400000,4,Sinh vien,0
